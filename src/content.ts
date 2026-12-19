@@ -39,5 +39,5 @@ export const projects: Project[] = [
 
 export const stack = {                                   // CHECK: only keep what you'd be happy to be asked about
   Languages: ["SQL", "Python", "Scheme"],
-  "Web & tools": ["React", "Vite", "Docker", "Git"],
+  "Web & tools": ["Docker", "Git"],
 };

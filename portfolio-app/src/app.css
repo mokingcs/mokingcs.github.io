@@ -1,0 +1,48 @@
+/* Layout only: the look of buttons, cards and chips comes from src/ui. */
+.page { max-width: var(--page-wide); margin: 0 auto; padding: 2.5rem 1.25rem 3rem; display: grid; gap: var(--section-gap); }
+
+.top { display: flex; align-items: center; justify-content: space-between; gap: 1rem; flex-wrap: wrap; }
+.top h1 { font-size: var(--text-3xl); font-weight: 700; letter-spacing: -0.03em; line-height: 1.1; color: var(--dark-text); }
+.role { color: var(--ink-muted); font-size: var(--text-md); margin-top: 0.25rem; }
+
+.board { display: grid; grid-template-columns: repeat(6, 1fr); gap: var(--grid-gap); align-items: stretch; }
+.board > .ui-card { display: flex; flex-direction: column; gap: 1rem; min-width: 0; }
+.intro   { grid-column: span 4; }
+.facts   { grid-column: span 2; }
+.lead    { grid-column: span 6; padding: 0 !important; overflow: hidden; display: grid !important; grid-template-columns: 1.2fr 1fr; gap: 0 !important; }
+.project { grid-column: span 3; }
+.stack   { grid-column: span 6; }
+
+.lede { font-size: var(--text-xl); line-height: 1.35; letter-spacing: -0.015em; color: var(--dark-text); max-width: 34ch; }
+.card-actions { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-top: auto; }
+.tags { display: flex; flex-wrap: wrap; gap: 0.375rem; }
+.project p, .lead-body p { color: var(--ink-muted); }
+
+.shot { width: 100%; height: 100%; object-fit: cover; object-position: top left; display: block; min-height: 15rem; }
+.lead-body { display: flex; flex-direction: column; gap: 1rem; padding: var(--card-pad); }
+
+.stack { flex-direction: row !important; flex-wrap: wrap; gap: 1.5rem 3rem !important; }
+.stack > .ui-card-head { flex-basis: 100%; }
+.stack-group { display: grid; gap: 0.5rem; }
+.stack-group h3 { font-size: var(--text-sm); font-weight: 500; color: var(--ink-muted); }
+
+/* Text on the solid accent must be dark; white fails contrast on cyan. */
+.ui-btn.primary { --b-fg: var(--on-primary); }
+
+footer { display: flex; justify-content: space-between; gap: 1rem; flex-wrap: wrap; color: var(--ink-muted); font-size: var(--text-sm); }
+footer a { text-decoration: underline; text-underline-offset: 0.2em; }
+footer a:hover { color: var(--ink); }
+
+@media (max-width: 1024px) {
+  .intro { grid-column: span 6; }
+  .facts { grid-column: span 6; }
+  .lead { grid-template-columns: 1fr !important; }
+  .shot { min-height: 0; max-height: 18rem; }
+}
+@media (max-width: 768px) {
+  .page { padding-top: 1.5rem; }
+  .project { grid-column: span 6; }
+  .top h1 { font-size: var(--text-2xl); }
+  .lede { font-size: var(--text-lg); }
+}
+@media (prefers-reduced-motion: reduce) { * { transition: none !important; scroll-behavior: auto !important; } }
