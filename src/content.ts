@@ -2,7 +2,7 @@ export const me = {
   name: "Matisse",                        
   role: "Software development student",                  
   status: "Doing random projects",                                    
-  intro: "I build web apps and the services behind them, and I care about interfaces that stay calm and fast. I'm looking for a place to keep learning on real projects."
+  intro: "I build web apps and the services behind them, and I care about interfaces that stay calm and fast. I'm looking for a place to keep learning on real projects.",
   email: "mokingcs@gmail.com",
   github: "https://github.com/mokingcs",
   linkedin: "",                                          
