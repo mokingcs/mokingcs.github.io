@@ -34,10 +34,17 @@ export const lead: Project = {
 
 // FILL: add your own projects here. Remove the // to turn the example on.
 export const projects: Project[] = [
+  {
+    title: "Home server",
+    blurb: "An Ubuntu server that I built from old PC parts and run myself. It is far more than I need, on purpose: it is where I try out industry-standard tools. It hosts Bloom, my photos, media and family tree in Docker containers, with Caddy in front and remote access over Tailscale. Prometheus and Grafana monitor the machine, its containers and the health of its disks.",
+    tags: ["Immich", "Jellyfin", "Gramps Web", "AdGuard Home", "UrBackup", "Portainer"],
+  },
   // { title: "Project name", blurb: "The problem, what you built, the result.", tags: ["Python"], source: "https://github.com/..." },
 ];
 
 export const stack = {                                   // CHECK: only keep what you'd be happy to be asked about
   Languages: ["SQL", "Python", "Scheme"],
   "Web & tools": ["Docker", "Git"],
+  "Infrastructure": ["Linux", "Caddy", "Tailscale"],
+  "Monitoring": ["Prometheus", "Grafana", "cAdvisor"],
 };

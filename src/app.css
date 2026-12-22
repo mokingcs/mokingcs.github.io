@@ -11,6 +11,7 @@
 .facts   { grid-column: span 2; }
 .lead    { grid-column: span 6; padding: 0 !important; overflow: hidden; display: grid !important; grid-template-columns: 1.2fr 1fr; gap: 0 !important; }
 .project { grid-column: span 3; }
+.lead + .project:has(+ .stack) { grid-column: span 6; }
 .stack   { grid-column: span 6; }
 
 .lede { font-size: var(--text-xl); line-height: 1.35; letter-spacing: -0.015em; color: var(--dark-text); max-width: 34ch; }
